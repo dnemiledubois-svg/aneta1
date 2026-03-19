@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sitio en construcción</title>
+
+<!-- Lucide Icons -->
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<style>
+
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:system-ui, sans-serif;
+}
+
+/* FONDO */
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(-45deg,#0f172a,#1e293b,#020617,#1e293b);
+background-size:400% 400%;
+animation:gradient 12s ease infinite;
+color:white;
+}
+
+/* ANIMACIÓN FONDO */
+@keyframes gradient{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+/* CONTENEDOR */
+.container{
+text-align:center;
+max-width:600px;
+padding:40px;
+animation:fade 1.5s ease;
+}
+
+/* FADE */
+@keyframes fade{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+/* ZONA ENGRANAJES */
+.gears{
+position:relative;
+width:120px;
+height:100px;
+margin:0 auto 25px;
+}
+
+/* ICONOS */
+.gear{
+position:absolute;
+stroke:#f97316;
+width:70px;
+height:70px;
+}
+
+/* GRANDE */
+.gear-big{
+left:10px;
+top:0;
+animation:spin 8s linear infinite;
+}
+
+/* PEQUEÑO */
+.gear-small{
+right:10px;
+bottom:0;
+width:45px;
+height:45px;
+animation:spin-reverse 5s linear infinite;
+}
+
+/* ANIMACIONES */
+@keyframes spin{
+from{transform:rotate(0deg);}
+to{transform:rotate(360deg);}
+}
+
+@keyframes spin-reverse{
+from{transform:rotate(360deg);}
+to{transform:rotate(0deg);}
+}
+
+/* TEXTO */
+h1{
+font-size:36px;
+margin-bottom:10px;
+}
+
+p{
+opacity:0.7;
+margin-bottom:10px;
+}
+
+.sub{
+opacity:0.5;
+font-size:14px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- ICONOS -->
+<div class="gears">
+  <i data-lucide="settings" class="gear gear-big"></i>
+  <i data-lucide="settings" class="gear gear-small"></i>
+</div>
+
+<h1>Sitio en construcción</h1>
+
+<p>Estamos trabajando para lanzar nuestra nueva página.</p>
+
+<p class="sub">Pronto estaremos en línea.</p>
+
+</div>
+
+<!-- Activar iconos -->
+<script>
+lucide.createIcons();
+</script>
+
+</body>
+</html>
